@@ -4,23 +4,23 @@ year: 2022
 repo: AdaCompNUS__GAMMA
 url: https://github.com/AdaCompNUS/GAMMA
 commit: c797096
-paper: GAMMA: A General Agent Motion Model for Autonomous Driving
+paper: "GAMMA: A General Agent Motion Model for Autonomous Driving"
 languages: C++, Python
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/build_all.sh, docker/run_demo.sh
 base_image: ubuntu:20.04
-gpu_required: no
+gpu_required: "no"
 data: bundled
 demo: GAMMA prediction (12 frames / 4.8 s) on all 8 bundled datasets (ETH, Hotel, Zara1/2, Univ001/003, UTown, CROSS) + gamma_compute_accuracy.py ADE/FDE, compared with paper Tables I/II
 run_command: docker build --progress=plain -t osrr/adacompnus__gamma:demo . && docker run --rm --name osrr_gamma osrr/adacompnus__gamma:demo
 result: success
-result_detail: ADE/FDE (m) ETH 0.507/1.085, Hotel 0.284/0.593, Zara1 0.358/0.858, Zara2 0.282/0.683, Univ 0.443/1.065, UTown 0.343/0.841, CROSS 0.654/1.793 vs paper 0.51/1.08, 0.28/0.59, 0.36/0.86, 0.28/0.68, 0.44/1.06, 0.32/0.84, 0.64/1.77; RESULT: PASS
+result_detail: "ADE/FDE (m) ETH 0.507/1.085, Hotel 0.284/0.593, Zara1 0.358/0.858, Zara2 0.282/0.683, Univ 0.443/1.065, UTown 0.343/0.841, CROSS 0.654/1.793 vs paper 0.51/1.08, 0.28/0.59, 0.36/0.86, 0.28/0.68, 0.44/1.06, 0.32/0.84, 0.64/1.77; RESULT: PASS"
 fixes: none needed in code; dataset is a compile-time constant so the image builds 8 sed-patched copies of the predictor (upstream files untouched)
 image_size: 474 MB
 build_minutes: 1
 work_minutes: 20
-date: 2026-12-05
+date: "2026-12-05"
 ---
 
 ## Summary
