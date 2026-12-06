@@ -67,7 +67,8 @@ Per-dataset predictor runtimes: Eth 7 s, Hotel 7 s, Zara01 2 s, Zara02 4 s, Univ
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/RAL/2022/repos/AdaCompNUS__GAMMA
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/AdaCompNUS__GAMMA.git
+cd AdaCompNUS__GAMMA
 docker build --progress=plain -t osrr/adacompnus__gamma:demo .
 docker run --rm --name osrr_gamma osrr/adacompnus__gamma:demo                     # all datasets
 docker run --rm --name osrr_gamma osrr/adacompnus__gamma:demo /opt/GAMMA/docker/run_demo.sh Eth Cross_ct
